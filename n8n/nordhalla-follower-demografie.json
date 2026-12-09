@@ -1,0 +1,246 @@
+{
+  "name": "Nordhalla – Instagram Follower-Demografie (nur lesen)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "a1",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const accounts = [\n  { id: '17841456935185483', name: 'NordHalla Deutschland' },\n  { id: '17841438588452197', name: 'Nordhalla Ahnenwissen' },\n  { id: '17841472904308229', name: 'Nordhalla US' },\n];\nconst base = 'https://graph.facebook.com';\nconst out = [];\nfor (const a of accounts) {\n  out.push({ json: { account_id: a.id, account: a.name, aufteilung: 'profil',\n    url: `${base}/${a.id}?fields=username,followers_count` } });\n  for (const b of ['age,gender', 'country', 'city']) {\n    out.push({ json: { account_id: a.id, account: a.name, aufteilung: b,\n      url: `${base}/${a.id}/insights?metric=follower_demographics&period=lifetime&metric_type=total_value&breakdown=${b}` } });\n  }\n}\nreturn out;"
+      },
+      "id": "a2",
+      "name": "Anfragen",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $json.url }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "facebookGraphApi",
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 500
+            }
+          }
+        }
+      },
+      "id": "a3",
+      "name": "Graph API (GET)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const heute = new Date().toISOString().slice(0, 10);\nconst rows = [];\nconst items = $input.all();\nfor (let i = 0; i < items.length; i++) {\n  const req = $('Anfragen').itemMatching(i).json;\n  const r = items[i].json;\n  const basis = { abgerufen_am: heute, plattform: 'instagram', account_id: req.account_id,\n    account: req.account, aufteilung: req.aufteilung, alter: '', geschlecht: '', land: '',\n    stadt: '', follower: '', fehler: '' };\n  if (r.error) {\n    rows.push({ json: { ...basis, fehler: typeof r.error === 'string' ? r.error : JSON.stringify(r.error).slice(0, 300) } });\n    continue;\n  }\n  if (req.aufteilung === 'profil') {\n    rows.push({ json: { ...basis, account: r.username || req.account, follower: r.followers_count ?? '' } });\n    continue;\n  }\n  const bd = r.data?.[0]?.total_value?.breakdowns?.[0];\n  if (!bd || !bd.results?.length) {\n    rows.push({ json: { ...basis, fehler: 'keine Daten (unter 100 Follower oder fehlende Berechtigung)' } });\n    continue;\n  }\n  for (const res of bd.results) {\n    const row = { ...basis, follower: res.value };\n    bd.dimension_keys.forEach((k, j) => {\n      const v = res.dimension_values[j];\n      if (k === 'age') row.alter = v;\n      if (k === 'gender') row.geschlecht = v;\n      if (k === 'country') row.land = v;\n      if (k === 'city') row.stadt = v;\n    });\n    rows.push({ json: row });\n  }\n}\nreturn rows;"
+      },
+      "id": "a4",
+      "name": "In Zeilen umwandeln",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "13rTYqLGSEpv76pREML6duubAC4WdMKOj5CHKFeHyBj4"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Untitled"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "abgerufen_am",
+              "displayName": "abgerufen_am",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "plattform",
+              "displayName": "plattform",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "account_id",
+              "displayName": "account_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "account",
+              "displayName": "account",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "aufteilung",
+              "displayName": "aufteilung",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "alter",
+              "displayName": "alter",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "geschlecht",
+              "displayName": "geschlecht",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "land",
+              "displayName": "land",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "stadt",
+              "displayName": "stadt",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "follower",
+              "displayName": "follower",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "fehler",
+              "displayName": "fehler",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "a5",
+      "name": "Ins Sheet schreiben",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        880,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Anfragen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anfragen": {
+      "main": [
+        [
+          {
+            "node": "Graph API (GET)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Graph API (GET)": {
+      "main": [
+        [
+          {
+            "node": "In Zeilen umwandeln",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "In Zeilen umwandeln": {
+      "main": [
+        [
+          {
+            "node": "Ins Sheet schreiben",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
