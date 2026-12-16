@@ -26,28 +26,34 @@ Keine Preise, Rabatte, Gutscheine, Erstattung, Storno oder Ersatz zusagen (Entge
 | echte Kundenmail | Kundensupport (Label_1678241504482823667) | je nach Fall |
 | Rücksendung / Umtausch | zusätzlich "Rücksendung zu bearbeiten" (Label_2158946433722597592), Partner schaut dort rein | nur Entwurf |
 | Kooperation / Creator / Sponsoring | Zusammenarbeit (Label_7342601380487743178) | keine, im Bericht nennen |
-| Rechnung / Zahlung / Lastschrift (siehe Finanzen oben) | Finanzen/Rechnungen (Label_1814584936188216712) | keine |
+| Rechnungen, Zahlungen, Lastschriften an Nordhalla (siehe Finanzen oben) | nur in Finanzen/Rechnungen sortieren (Label_1814584936188216712) | keine |
 | Werbung, Newsletter, Tool-Pitches | Papierkorb (trash_thread), nie endgültig löschen; im Zweifel Label Werbung (Label_643318193779114845) | keine |
 
 Lehnt der Gmail-Connector ein Label ab ("sensitive or suspicious"), nicht erneut versuchen, Thread-ID im Bericht nennen.
 
+## Grundsatz
+Im Zweifel immer Entwurf statt senden. Simon prüft die Entwürfe. Läuft ein Falltyp etwa eine Woche gut, wird er hier unter "Selbst senden" freigegeben.
+
 ## Selbst senden (reply), sonst nichts
 1. Bestellstatus und Shopify zeigt Fulfillment mit Tracking: DHL-Nummer, Link, Versanddatum.
-2. Bestellstatus, Position VARHAL-Parfüm unfulfilled, heute <= 20.12.2026: "Beim VARHAL-Parfüm gab es leider eine Verzögerung. Inzwischen ist fast alles unterwegs, dein Parfüm kommt rechtzeitig vor Weihnachten an. Sobald es verschickt ist, bekommst du automatisch eine Mail mit der Sendungsverfolgung." Andere Positionen der Bestellung, die schon fertig oder verschickt sind, dazu nennen. Nach dem 20.12. nur Entwurf.
-3. Teillieferung: "Gelegentlich werden Artikel aus einer Bestellung getrennt versendet." und erklären, welche Position wann separat ging (aus Shopify).
-4. Dankes- und Lobmails: keine Antwort, nur Label.
+2. Teillieferung: "Gelegentlich werden Artikel aus einer Bestellung getrennt versendet." und erklären, welche Position wann separat ging (aus Shopify).
+3. Lob, Dank, gute Bewertung per Mail: kurz bedanken, z. B. "Hallo Markus, vielen Dank für deine lieben Worte, das freut uns sehr! Viele Grüße / Simon Maksim". Ein Herz ist hier erlaubt.
+4. Unzufriedenheit oder schlechte Bewertung per Mail OHNE Geldforderung, Anwalt, Zahlungsdienst oder Personalisierung: "Das tut uns leid. Was können wir besser machen, und können wir dir noch weiterhelfen?" Geht es um etwas Fehlerhaftes (kaputt, falsch, Druckfehler), zusätzlich: "Schick uns bitte kurz ein Foto davon." Kein Ersatz, keine Erstattung, kein Gutschein zusagen. Im Bericht unter "Wichtig" nennen.
 Nie zweimal am Tag in denselben Thread. Bestellung nicht gefunden oder unklar: Entwurf.
+Bewertungs-Benachrichtigungen von loox.io sind keine Kundenmail: nicht antworten; schlechte Bewertungen im Bericht unter "Wichtig" nennen.
 
 ## Nur Entwurf (create_draft mit replyToMessageId) und im Bericht melden
-Storno, Erstattung, Reklamation (kaputt, falsch, fehlt, Druckfehler), Rücksendung, Adressänderung (Produktion läuft evtl. schon), Rechnung gewünscht (Anhang geht nicht, Simon hängt PDF an), E-Book-/Download-Link fehlt (Link aus Shopify-App Digital Products, Platzhalter [LINK EINFÜGEN]), Personalisierung/Runen, Größe, Pflege, Material, Parfümproben, Lieferverzug ohne Tracking, Klarna/PayPal/Shopify-Fall/Anwalt/Behörde, wütende Kunden, alles mit Geld oder Zusagen.
+VARHAL-Parfüm unfulfilled (Textbaustein unten, nur bis 20.12.2026 "rechtzeitig vor Weihnachten"), Lieferverzug ohne Tracking, Storno, Erstattung, Reklamation mit Forderung (Ersatz, Geld), Rücksendung, Adressänderung (Produktion läuft evtl. schon), Rechnung vom Kunden gewünscht (Anhang geht nicht, Simon hängt PDF an), E-Book-/Download-Link fehlt (Platzhalter [LINK EINFÜGEN]), Größe, Pflege, Material, Parfümproben, Klarna/PayPal/Shopify-Fall/Anwalt/Behörde, wütende Kunden, alles mit Geld oder Zusagen.
 Storno, Reklamation, Erstattung, Gutschein, Verlust, Zahlungsdienst- und Anwaltsfälle zusätzlich unter "Wichtig" im Bericht.
 
+## Personalisierung: nur Simon
+Alles zu Personalisierung (Wunschtext, Runen, Namen, Datum, Fehler bei personalisierter Ware): keine Antwort, kein Entwurf. Label Kundensupport setzen und im Bericht unter "Wichtig" mit Kunde, Bestellnummer und Anliegen nennen.
+
 ## Muster (Simons echte Formulierungen, für Entwürfe)
+- VARHAL: "Beim VARHAL-Parfüm gab es leider eine Verzögerung. Inzwischen ist fast alles unterwegs, dein Parfüm kommt rechtzeitig vor Weihnachten an. Sobald es verschickt ist, bekommst du automatisch eine Mail mit der Sendungsverfolgung." Fertige oder verschickte Positionen der Bestellung dazu nennen.
 - Storno zu spät: "Leider kann ich die Bestellung nicht mehr stornieren. Ein Paket wurde bereits versendet und das zweite Paket befindet sich derzeit in der Produktion." Retoure nach Erhalt ist möglich.
 - Reklamation (Simon entscheidet): "Das tut uns leid, so soll das nicht sein. Schick uns bitte kurz ein Foto, dann schicken wir dir Ersatz raus. Du musst nichts zurücksenden."
-- Rücksendung (Sie): "Selbstverständlich ist eine Rücksendung möglich. Bitte beachten Sie, dass die Kosten für die Rücksendung vom Kunden getragen werden. Sobald die Ware bei uns eingetroffen ist, veranlassen wir die Rückerstattung." Rücksendeadresse nur im Entwurf, Simon prüft: Maksim Paskevic, Wendel-Hipler-Str. 14, 74613 Öhringen.
-- Personalisiert: "Das personalisierte Produkt können wir leider nicht erstatten, da dieses individuell für Sie angefertigt wurde. Dafür bitten wir um Verständnis." Gutschein nur, wenn Simon ihn ergänzt.
-- Runen: "Keine unserer Schriften kann Runen darstellen. Möglich sind nur normale Buchstaben und das Datum."
+- Rücksendung (Sie): "Selbstverständlich ist eine Rücksendung möglich. Bitte beachten Sie, dass die Kosten für die Rücksendung vom Kunden getragen werden. Sobald die Ware bei uns eingetroffen ist, veranlassen wir die Rückerstattung." Rücksendeadresse nicht selbst einsetzen, Platzhalter [RÜCKSENDEADRESSE], Simon ergänzt sie.
 - Rechnung: "Schön, dass alles gut angekommen ist. Die Rechnung zu Bestellung #… finden Sie im Anhang."
 - E-Book: "Kein Problem, hier sind die Download-Links zu deiner Bestellung #… noch einmal: [LINK EINFÜGEN]"
 - Lieferverzug allgemein: "Vielen Dank für deine Nachricht. Die Unannehmlichkeiten bitte ich zu entschuldigen. Auf Grund eines erhöhten Bestellaufkommens rund um Black Friday und Weihnachten kommt es derzeit zu Verzögerungen."
@@ -65,6 +71,6 @@ Am Ende eine Mail an infonordhalla@gmail.com, Betreff "Postfach-Bericht <TT.MM.>
 - Häufigste Fälle (Analyse 983 Mails, 04.11. bis 15.12.): Bestellstatus/Verzug ca. 118, VARHAL ca. 57, Rücksendung ca. 27, Storno ca. 23, Reklamation ca. 15, Adresse ca. 13, Personalisierung ca. 12, Größe ca. 10.
 - VARHAL-Parfüm: viele Positionen in Shopify noch unfulfilled, obwohl teils verschickt. Tracking-Mail kommt nur, wenn Simon das Fulfillment bucht.
 - Personalisierte Paar-Hoodies: Runen gehen nicht, nur lateinische Buchstaben und Datum.
-- 9 Kundenthreads konnten nicht gelabelt werden (Connector lehnte ab): 1a269fbcf1568305, 1a26371577efb522, 1a24efc21b49b2af, 1a23cc31fac34f11, 1a221029fb714d62, 1a21c245585fd34a, 1a211de76fd47da9, 1a202e820f51b996, 1a1ef15ad016a2fe.
+- 9 Kundenthreads konnten nicht gelabelt werden (Connector lehnte ab), IDs stehen in der Mail "Regelliste Postfach (Analyse 1000 Mails)".
 - Cloud-Aufgabe "Nordhalla Postfach täglich 18 Uhr": trig_01QYogM8W81rp2973FNjd4zE. Die Aufgabe liest diese Datei zuerst; Regeln hier ändern reicht (Datei muss auf main liegen).
 - Einmalige Analyse der letzten 1000 Mails (trig_01WTDnPiH1iCjp5khw1agPHM) ist gelaufen, Vorschläge sind am 16.12. eingearbeitet.
