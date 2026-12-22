@@ -51,7 +51,7 @@ Vor dem Antworten Simons gesendete Kundenantworten der letzten 3 Tage lesen (in:
 - Fehlt eine Information für eine Zusage, die sichere Formulierung aus den Mustern nehmen statt einer Lücke. Lässt sich der Fall ohne Simons Entscheidung gar nicht beantworten (z. B. Personalisierung, Geld), keinen Entwurf schreiben, nur Bericht.
 - Immer mit Namen anreden: Vorname bzw. Nachname aus Shopify (customer firstName/lastName), wenn die Mail keinen Namen nennt. "Hallo," nur, wenn auch Shopify keinen Namen hat.
 - Pro Thread nur ein Entwurf: Liegt im Thread schon ein Entwurf von uns, diesen mit delete_draft löschen und den neuen schreiben.
-- Sendungsverfolgung immer als direkter Link: https://nolp.dhl.de/nextt-online-public/set_identcodes.do?lang=de&idc=SENDUNGSNUMMER (keine google.com/url-Links).
+- Sendungsverfolgung: KEIN Link, nur die Nummer: "Die Sendungsnummer lautet 00340434...". (Gilt auch beim Selbst-Senden.)
 - E-Book-Link fehlt: keinen Entwurf, nur Bericht (Link kommt aus Digital Products).
 - Rücksendeadresse ausschreiben: die Shop-Adresse aus dem Fuß unserer Newsletter-Mails (Absender simax@nordhalla.de), Name "Nordhalla" davor.
 
@@ -59,7 +59,7 @@ Vor dem Antworten Simons gesendete Kundenantworten der letzten 3 Tage lesen (in:
 Im Zweifel immer Entwurf statt senden. Simon prüft die Entwürfe. Läuft ein Falltyp etwa eine Woche gut, wird er hier unter "Selbst senden" freigegeben.
 
 ## Selbst senden (reply), sonst nichts
-1. Bestellstatus und Shopify zeigt Fulfillment mit Tracking: DHL-Nummer, Link, Versanddatum.
+1. Bestellstatus und Shopify zeigt Fulfillment mit Tracking: DHL-Sendungsnummer und Versanddatum, ohne Link.
 2. Teillieferung: "Deine Bestellung kommt in mehreren Paketen zu dir." und nennen, welche Position wann mit welcher Sendungsnummer verschickt wurde (aus Shopify).
 3. Lob, Dank, gute Bewertung per Mail: kurz bedanken, z. B. "Hallo Markus, vielen Dank für deine lieben Worte, das freut uns sehr! Viele Grüße / Simon Maksim". Ein Herz ist hier erlaubt.
 4. Unzufriedenheit oder schlechte Bewertung per Mail OHNE Geldforderung, Anwalt, Zahlungsdienst oder Personalisierung: "Danke für deine ehrliche Rückmeldung. Was können wir besser machen, und können wir dir noch weiterhelfen?" Geht es um etwas Fehlerhaftes (kaputt, falsch, Druckfehler), zusätzlich: "Schick uns bitte kurz ein Foto davon." Kein Ersatz, keine Erstattung, kein Gutschein zusagen. Im Bericht unter "Wichtig" nennen.
@@ -78,14 +78,21 @@ Alles zu Personalisierung (Wunschtext, Runen, Namen, Datum, Fehler bei personali
 - VARHAL ab 21.12.: "Vielen Dank für deine Geduld. Dein Parfüm aus Bestellung #… kommt in den nächsten Tagen bei dir an. Aufgrund des hohen Paketaufkommens in der Weihnachtszeit kommt es derzeit zu leichten Verzögerungen bei der Zustellung." Simon am 22.12.: "Dein Paket sollte voraussichtlich morgen, spätestens jedoch direkt nach Weihnachten bei dir ankommen."
 - Soll ein Weihnachtsgeschenk werden: zusätzlich "Wir wissen, dass es ein Weihnachtsgeschenk werden soll, und tun alles dafür, dass es so schnell wie möglich bei dir ist."
 - Kunde ist verärgert, enttäuscht, fragt mehrmals oder hat ein Problem (Warten, Fehler, Missverständnis): IMMER zuerst entschuldigen, dann die Zusage. Simons Formulierungen: "Sorry für die Unannehmlichkeiten." / "Entschuldige bitte die Unannehmlichkeiten." / "Es tut uns wirklich leid, dass du so lange warten musst." Bei Sie: "Entschuldigen Sie bitte die Unannehmlichkeiten." bzw. "Die Unannehmlichkeiten bitte ich zu entschuldigen."
+- Parfüm, Kunde fragt erneut (Simon 22.12.): "Dein Paket wurde bereits versendet." bzw. Sie: "Alle Bestellungen wurden bereits versendet. Die Lieferung wird in den nächsten Tagen oder kurz nach Weihnachten bei Ihnen eintreffen." Oder: "Aufgrund der Feiertage kam es leider zu Verzögerungen. Dein Paket sollte voraussichtlich morgen, spätestens jedoch direkt nach Weihnachten bei dir ankommen."
+- Paket laut Kunde nicht da: erst "Bitte prüfe sicherheitshalber, ob es bei einem Nachbarn oder an einem Ablageort hinterlegt wurde." Ist es dort auch nicht (Simon 22.12.): "Es kann sein, dass dein Paket morgen noch ankommt. Falls nicht, schicken wir dir sofort ein neues zu." Nur Entwurf, Ersatz entscheidet Simon, unter "Wichtig" melden.
+- NIE eine Sendungsnummer oder Versandmail fürs Parfüm versprechen. Genau das hat Helena (#17999) wütend gemacht. Beschwert sich jemand, dass die versprochene Sendungsnummer fehlt: "Entschuldige bitte, dass das mit der Sendungsnummer nicht geklappt hat." und dann die Lösung, nie erklären warum.
 - Frage nach Sendungsverfolgung/Paketdienst beim Parfüm (Simon, 17.12.): "Bei der Sendung handelt es sich um ein Paket, das zugestellt wird. Der Zusteller wird selbstverständlich klingeln und eine Benachrichtigung hinterlassen, falls das Paket nicht abgegeben werden kann."
 - Kleidung in Produktion (Simon, 14.12.): "Danke für deine Bestellung. Dein [Produkt] ist bereits in der Produktion. Wir tun alles dafür, dass es vor Weihnachten bei dir ist. Sobald das Paket bei DHL ist, bekommst du automatisch eine Mail mit der Sendungsverfolgung."
 - Lieferzeit allgemein: "Wir versenden innerhalb von 3 bis 6 Werktagen."
 - Falscher Artikel (Simon, 16.12.): "Vielen Dank für Ihre Nachricht zu Bestellung #… und entschuldigen Sie bitte das Versehen. Schicken Sie uns bitte kurz ein Foto mit dem Etikett, dann prüfen wir das."
 - Kaputt, erste Antwort: "Das tut uns leid, so soll das nicht sein. Schick uns bitte kurz ein Foto davon." Ersatz entscheidet Simon; seine Formulierung danach (17.12.): "Vielen Dank für das Foto. Wir senden dir umgehend Ersatz zu. Eine Rücksendung der beschädigten Artikel ist nicht erforderlich. Wir wünschen dir schöne Feiertage!"
-- Rücksendung (Sie): "Selbstverständlich ist eine Rücksendung möglich. Bitte beachten Sie, dass die Kosten für die Rücksendung vom Kunden getragen werden. Sobald die Ware bei uns eingetroffen ist, veranlassen wir die Rückerstattung." Danach die Rücksendeadresse ausschreiben (siehe oben).
+- Rücksendung, erste Antwort (Simon 22.12.): erst nach dem Grund fragen: "Könnten Sie uns den Grund für die Rücksendung mitteilen? Das würde uns sehr helfen, unseren Service zu verbessern." Adresse erst danach.
+- Gratis-Geschenk ab 120 Euro fehlt: in Shopify lineItems prüfen, ob ein Geschenk im Warenkorb war. Wenn nicht (Simon): "Bei der Bestellung wurde leider keines der vier auswählbaren Geschenke zum Warenkorb hinzugefügt, weshalb auch keines mitgeschickt wurde." Nachsenden entscheidet Simon.
+- Kunde fragt nach zweitem Paket, Shopify zeigt nur eines (Simon): "Es gibt kein zweites Paket. Könntest du bitte prüfen, ob die Sendung bei einem Nachbarn abgegeben wurde?"
+- Rücksendung (Sie), wenn Grund geklärt: "Selbstverständlich ist eine Rücksendung möglich. Bitte beachten Sie, dass die Kosten für die Rücksendung vom Kunden getragen werden. Sobald die Ware bei uns eingetroffen ist, veranlassen wir die Rückerstattung." Danach die Rücksendeadresse ausschreiben (siehe oben).
 - Andere Zahlungsart gewünscht (Simon, 17.12.): "Das ist leider nicht möglich. Es stehen nur die Zahlungsarten zur Verfügung, die regulär im Checkout angeboten werden."
 - Rechnung: "Schön, dass alles gut angekommen ist. Die Rechnung zu Bestellung #… finden Sie im Anhang."
+- Lob/Dank: warm und persönlich auf das eingehen, was der Kunde schreibt, keine Verwaltungssätze wie "Wir haben uns notiert". Simon 22.12.: "Vielen Dank für deine Rückmeldung und die netten Worte! Wir freuen uns sehr, dass dir das Parfüm so gut gefällt. Deine Nachricht hat uns auf jeden Fall ein Schmunzeln ins Gesicht gezaubert."
 - Dank/Lob (Simon): "Wir freuen uns sehr darüber. Vielen Dank! Wir wünschen dir schöne Feiertage!" oder "Vielen Dank! Wir wünschen dir ebenfalls ein schönes Yulfest und tolle Feiertage!" Nach geklärtem Missverständnis: "Gar kein Problem, das kann ja mal passieren! Schön, dass wir das klären konnten."
 - Proben: "Unsere Proben sind ab Januar verfügbar. Trag dich gern in den Newsletter ein, dann erfährst du es zuerst."
 
