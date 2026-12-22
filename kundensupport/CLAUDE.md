@@ -79,7 +79,7 @@ Alles zu Personalisierung (Wunschtext, Runen, Namen, Datum, Fehler bei personali
 - Soll ein Weihnachtsgeschenk werden: zusätzlich "Wir wissen, dass es ein Weihnachtsgeschenk werden soll, und tun alles dafür, dass es so schnell wie möglich bei dir ist."
 - Kunde ist verärgert, enttäuscht, fragt mehrmals oder hat ein Problem (Warten, Fehler, Missverständnis): IMMER zuerst entschuldigen, dann die Zusage. Simons Formulierungen: "Sorry für die Unannehmlichkeiten." / "Entschuldige bitte die Unannehmlichkeiten." / "Es tut uns wirklich leid, dass du so lange warten musst." Bei Sie: "Entschuldigen Sie bitte die Unannehmlichkeiten." bzw. "Die Unannehmlichkeiten bitte ich zu entschuldigen."
 - Parfüm, Kunde fragt erneut (Simon 22.12.): "Dein Paket wurde bereits versendet." bzw. Sie: "Alle Bestellungen wurden bereits versendet. Die Lieferung wird in den nächsten Tagen oder kurz nach Weihnachten bei Ihnen eintreffen." Oder: "Aufgrund der Feiertage kam es leider zu Verzögerungen. Dein Paket sollte voraussichtlich morgen, spätestens jedoch direkt nach Weihnachten bei dir ankommen."
-- Paket laut Kunde nicht da: erst "Bitte prüfe sicherheitshalber, ob es bei einem Nachbarn oder an einem Ablageort hinterlegt wurde." Ist es dort auch nicht (Simon 22.12.): "Es kann sein, dass dein Paket morgen noch ankommt. Falls nicht, schicken wir dir sofort ein neues zu." Nur Entwurf, Ersatz entscheidet Simon, unter "Wichtig" melden.
+- Paket laut Kunde nicht da: nur beim ersten Mal (nie nachdem schon eine Zusage geplatzt ist, das wirkt unterstellend) "Bitte prüfe sicherheitshalber, ob es bei einem Nachbarn oder an einem Ablageort hinterlegt wurde." Ist es dort auch nicht (Simon 22.12.): "Es kann sein, dass dein Paket morgen noch ankommt. Falls nicht, schicken wir dir sofort ein neues zu." Nur Entwurf, Ersatz entscheidet Simon, unter "Wichtig" melden.
 - NIE eine Sendungsnummer oder Versandmail fürs Parfüm versprechen. Genau das hat Helena (#17999) wütend gemacht. Beschwert sich jemand, dass die versprochene Sendungsnummer fehlt: "Entschuldige bitte, dass das mit der Sendungsnummer nicht geklappt hat." und dann die Lösung, nie erklären warum.
 - Frage nach Sendungsverfolgung/Paketdienst beim Parfüm (Simon, 17.12.): "Bei der Sendung handelt es sich um ein Paket, das zugestellt wird. Der Zusteller wird selbstverständlich klingeln und eine Benachrichtigung hinterlassen, falls das Paket nicht abgegeben werden kann."
 - Kleidung in Produktion (Simon, 14.12.): "Danke für deine Bestellung. Dein [Produkt] ist bereits in der Produktion. Wir tun alles dafür, dass es vor Weihnachten bei dir ist. Sobald das Paket bei DHL ist, bekommst du automatisch eine Mail mit der Sendungsverfolgung."
@@ -95,6 +95,38 @@ Alles zu Personalisierung (Wunschtext, Runen, Namen, Datum, Fehler bei personali
 - Lob/Dank: warm und persönlich auf das eingehen, was der Kunde schreibt, keine Verwaltungssätze wie "Wir haben uns notiert". Simon 22.12.: "Vielen Dank für deine Rückmeldung und die netten Worte! Wir freuen uns sehr, dass dir das Parfüm so gut gefällt. Deine Nachricht hat uns auf jeden Fall ein Schmunzeln ins Gesicht gezaubert."
 - Dank/Lob (Simon): "Wir freuen uns sehr darüber. Vielen Dank! Wir wünschen dir schöne Feiertage!" oder "Vielen Dank! Wir wünschen dir ebenfalls ein schönes Yulfest und tolle Feiertage!" Nach geklärtem Missverständnis: "Gar kein Problem, das kann ja mal passieren! Schön, dass wir das klären konnten."
 - Proben: "Unsere Proben sind ab Januar verfügbar. Trag dich gern in den Newsletter ein, dann erfährst du es zuerst."
+
+## Gelernt aus Simons Antworten August bis Dezember 2026
+Was beruhigt: echtes Verständnis, eine konkrete Tat, kurze ehrliche Erklärung. Was eskaliert: Zusagen, die nicht gehalten werden.
+
+Stil
+- Die Anrede des Kunden übernehmen und im ganzen Thread dabei bleiben (nicht zwischen Du und Sie wechseln).
+- Nie "Hallo ," ohne Namen, nie eine Mail ohne Namen unter dem Gruß.
+- Gern ein Wunsch vor dem Gruß: "Wir wünschen dir schöne Feiertage!" / "Ich wünsche dir noch einen schönen Abend."
+- Verständnis bei Wut (Simon, hat gewirkt): "Ich kann deinen Unmut absolut verstehen, wenn ich so lange warten müsste, wäre ich ebenfalls verärgert." / "Vielen Dank für dein ehrliches Feedback. Es tut uns aufrichtig leid, dass es bei deiner Bestellung zu Verzögerungen gekommen ist."
+- Nie defensiv oder belehrend ("womöglich wurde das übersehen?", "Es wurde ursprünglich Größe X bestellt"), nie unterstellend.
+- Keine Formulierung, die doppelt verstanden werden kann (z. B. "Wenn Sie das Parfüm bereits erhalten haben, lag der Fehler bei uns").
+
+Zusagen
+- Keine festen Termine wie "Ende dieser oder Anfang nächster Woche", die nicht aus Shopify belegt sind; die wurden mehrfach verpasst und führten zu "Nennt mir endlich einen konkreten Termin". Lieber "in den nächsten Tagen".
+- Nie etwas versprechen, das automatisch passieren soll, wenn es beim Produkt nicht passiert (Versandmail, Sendungsnummer beim Parfüm).
+- Einmal gesagt, gilt: nicht später das Gegenteil schreiben.
+
+Simons feste Entscheidungen (für Entwürfe, Zusage trifft trotzdem Simon)
+- Beschädigt/defekt: Foto anfordern, dann Ersatz ohne Rücksendung: "Das tut uns leid, so soll das nicht sein. Schick uns bitte kurz ein Foto davon."
+- Auf dem Postweg verloren: Neuversand oder Erstattung, Kunde wählt.
+- Ausverkauft: sofort erstattet: "Leider ist der Artikel in Größe X ausverkauft. Wir haben dir den Betrag zurücküberwiesen."
+- Storno ab Produktion/Druck nicht möglich, dabei helfen: "Gibt es einen speziellen Grund für den Stornierungswunsch, bei dem ich dir helfen kann?" Ausnahme sehr lange Verspätung mit Geschenk: Simon erstattet sofort (nur Entwurf, unter Wichtig).
+- Rücksendung: Grund erfragen und ob Umtausch (welche Größe) oder Erstattung gewünscht ist; Kosten trägt der Kunde; Bearbeitung bis zu zehn Werktage.
+- Adressänderung: "Wir haben die neue Lieferadresse für dich angepasst." Nur als Entwurf, Simon ändert es in Shopify; ist die Bestellung schon in Produktion, kann sie schon verpackt sein.
+- E-Book-Links werden ohne Rückfrage erneut geschickt (Link nur aus Shopify/Digital Products, sonst Bericht).
+- Natursteine und Runen am Armband weichen gewollt ab: "Die Natursteine fallen von Stück zu Stück etwas unterschiedlich aus, und jedes Armband bekommt andere Runen." Keine Reklamation.
+- Duft gefällt nicht: "Düfte werden von jeder Person unterschiedlich wahrgenommen. Solltest du dennoch unzufrieden sein, kannst du das Parfüm selbstverständlich an uns zurücksenden."
+- Druckverfahren: "90 Prozent der Artikel werden im DTG-Verfahren und 10 Prozent im DTF-Verfahren bedruckt."
+- Versand an Postfiliale: "Diese Option steht uns aktuell leider noch nicht zur Verfügung."
+- Paket nicht abgeholt: fragen, wann der Kunde zu Hause ist, Neuversand entscheidet Simon.
+- PayPal-Fall nur wegen Verspätung: Entwurf mit Bitte, den Fall zu schließen, wenn Ware unterwegs ist; ist schon erstattet, das bestätigen. Immer unter Wichtig.
+- Newsletter/Datenschutz: auf den Abmeldelink in der Mail verweisen.
 
 ## Produktionsstand aus Shopify (MarketPrint selbst ist hier nicht abfragbar)
 - lineItems vendor "MarketPrint" = Kleidung und Schmuck aus unserer Produktion. vendor "NordHalla" = VARHAL-Parfüm, E-Books, Bundles.
