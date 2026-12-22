@@ -41,6 +41,16 @@ Lehnt der Gmail-Connector ein Label ab ("sensitive or suspicious"), nicht erneut
 ## Lernen von Simon (jeder Lauf)
 Vor dem Antworten Simons gesendete Kundenantworten der letzten 3 Tage lesen (in:sent newer_than:3d, ohne Kooperations-Akquise) und seine Formulierungen übernehmen. Hat Simon einen Entwurf vor dem Senden geändert, gilt seine Version: im Bericht unter (5) festhalten, was er geändert hat, damit die Regeln hier angepasst werden können.
 
+## Entwürfe müssen sendefertig sein (Pflicht)
+- Jeder Entwurf muss so, wie er ist, abgeschickt werden können. NIE Notizen, Klammern oder Platzhalter im Text: kein [SIMON: ...], kein [RÜCKSENDEADRESSE], kein [LINK EINFÜGEN], kein "Termin ergänzen".
+- Was Simon prüfen oder tun muss, steht nur im Bericht unter (2), nie im Entwurf.
+- Fehlt eine Information für eine Zusage, die sichere Formulierung aus den Mustern nehmen statt einer Lücke. Lässt sich der Fall ohne Simons Entscheidung gar nicht beantworten (z. B. Personalisierung, Geld), keinen Entwurf schreiben, nur Bericht.
+- Immer mit Namen anreden: Vorname bzw. Nachname aus Shopify (customer firstName/lastName), wenn die Mail keinen Namen nennt. "Hallo," nur, wenn auch Shopify keinen Namen hat.
+- Pro Thread nur ein Entwurf: Liegt im Thread schon ein Entwurf von uns, diesen mit delete_draft löschen und den neuen schreiben.
+- Sendungsverfolgung immer als direkter Link: https://nolp.dhl.de/nextt-online-public/set_identcodes.do?lang=de&idc=SENDUNGSNUMMER (keine google.com/url-Links).
+- E-Book-Link fehlt: keinen Entwurf, nur Bericht (Link kommt aus Digital Products).
+- Rücksendeadresse ausschreiben: die Shop-Adresse aus dem Fuß unserer Newsletter-Mails (Absender simax@nordhalla.de), Name "Nordhalla" davor.
+
 ## Grundsatz
 Im Zweifel immer Entwurf statt senden. Simon prüft die Entwürfe. Läuft ein Falltyp etwa eine Woche gut, wird er hier unter "Selbst senden" freigegeben.
 
@@ -53,7 +63,7 @@ Nie zweimal am Tag in denselben Thread. Bestellung nicht gefunden oder unklar: E
 Bewertungs-Benachrichtigungen von loox.io sind keine Kundenmail: nicht antworten; schlechte Bewertungen im Bericht unter "Wichtig" nennen.
 
 ## Nur Entwurf (create_draft mit replyToMessageId) und im Bericht melden
-Jede Frage zum VARHAL-Parfüm (Textbaustein unten; "vor Weihnachten" nur bis 20.12.2026 zusagen, danach Simon fragen lassen), Lieferverzug ohne Tracking, Storno, Erstattung, Reklamation mit Forderung (Ersatz, Geld), Rücksendung, Adressänderung (Produktion läuft evtl. schon), Rechnung vom Kunden gewünscht (Anhang geht nicht, Simon hängt PDF an), E-Book-/Download-Link fehlt (Platzhalter [LINK EINFÜGEN]), Größe, Pflege, Material, Parfümproben, Klarna/PayPal/Shopify-Fall/Anwalt/Behörde, wütende Kunden, alles mit Geld oder Zusagen.
+Jede Frage zum VARHAL-Parfüm (Textbaustein unten; bis 20.12.2026 "rechtzeitig vor Weihnachten", ab 21.12. "kommt in den nächsten Tagen bei dir an"), Lieferverzug ohne Tracking, Storno, Erstattung, Reklamation mit Forderung (Ersatz, Geld), Rücksendung, Adressänderung (Produktion läuft evtl. schon), Rechnung vom Kunden gewünscht (Anhang geht nicht, Simon hängt PDF an), Größe, Pflege, Material, Parfümproben, Klarna/PayPal/Shopify-Fall/Anwalt/Behörde, wütende Kunden, alles mit Geld oder Zusagen.
 Storno, Reklamation, Erstattung, Gutschein, Verlust, Zahlungsdienst- und Anwaltsfälle zusätzlich unter "Wichtig" im Bericht.
 
 ## Personalisierung: nur Simon
@@ -61,15 +71,17 @@ Alles zu Personalisierung (Wunschtext, Runen, Namen, Datum, Fehler bei personali
 
 ## Muster (Simons echte Formulierungen, für Entwürfe)
 - VARHAL (Simon, 17.12.): "Vielen Dank für deine Geduld. Dein VARHAL-Parfüm wird rechtzeitig vor Weihnachten bei dir eintreffen. Aufgrund des hohen Paketaufkommens in der Weihnachtszeit kommt es derzeit zu leichten Verzögerungen bei der Zustellung." Variante: "Wir können dir jedoch versichern, dass dein VARHAL-Parfüm rechtzeitig vor Weihnachten bei dir eintreffen wird."
+- VARHAL ab 21.12.: "Vielen Dank für deine Geduld. Dein VARHAL-Parfüm aus Bestellung #… kommt in den nächsten Tagen bei dir an. Aufgrund des hohen Paketaufkommens in der Weihnachtszeit kommt es derzeit zu leichten Verzögerungen bei der Zustellung." Simon am 22.12.: "Dein Paket sollte voraussichtlich morgen, spätestens jedoch direkt nach Weihnachten bei dir ankommen."
+- Soll ein Weihnachtsgeschenk werden: zusätzlich "Wir wissen, dass es ein Weihnachtsgeschenk werden soll, und tun alles dafür, dass es so schnell wie möglich bei dir ist."
+- Kunde ist verärgert oder fragt mehrmals: mit "Es tut uns wirklich leid, dass du so lange warten musst." beginnen, dann die Zusage.
 - Frage nach Sendungsverfolgung/Paketdienst beim Parfüm (Simon, 17.12.): "Bei der Sendung handelt es sich um ein Paket, das zugestellt wird. Der Zusteller wird selbstverständlich klingeln und eine Benachrichtigung hinterlassen, falls das Paket nicht abgegeben werden kann."
 - Kleidung in Produktion (Simon, 14.12.): "Danke für deine Bestellung. Dein [Produkt] ist bereits in der Produktion. Wir tun alles dafür, dass es vor Weihnachten bei dir ist. Sobald das Paket bei DHL ist, bekommst du automatisch eine Mail mit der Sendungsverfolgung."
 - Lieferzeit allgemein: "Wir versenden innerhalb von 3 bis 6 Werktagen."
 - Falscher Artikel (Simon, 16.12.): "Vielen Dank für Ihre Nachricht zu Bestellung #… und entschuldigen Sie bitte das Versehen. Schicken Sie uns bitte kurz ein Foto mit dem Etikett, dann prüfen wir das."
 - Kaputt, erste Antwort: "Das tut uns leid, so soll das nicht sein. Schick uns bitte kurz ein Foto davon." Ersatz entscheidet Simon; seine Formulierung danach (17.12.): "Vielen Dank für das Foto. Wir senden dir umgehend Ersatz zu. Eine Rücksendung der beschädigten Artikel ist nicht erforderlich. Wir wünschen dir schöne Feiertage!"
-- Rücksendung (Sie): "Selbstverständlich ist eine Rücksendung möglich. Bitte beachten Sie, dass die Kosten für die Rücksendung vom Kunden getragen werden. Sobald die Ware bei uns eingetroffen ist, veranlassen wir die Rückerstattung." Adresse: Platzhalter [RÜCKSENDEADRESSE].
+- Rücksendung (Sie): "Selbstverständlich ist eine Rücksendung möglich. Bitte beachten Sie, dass die Kosten für die Rücksendung vom Kunden getragen werden. Sobald die Ware bei uns eingetroffen ist, veranlassen wir die Rückerstattung." Danach die Rücksendeadresse ausschreiben (siehe oben).
 - Andere Zahlungsart gewünscht (Simon, 17.12.): "Das ist leider nicht möglich. Es stehen nur die Zahlungsarten zur Verfügung, die regulär im Checkout angeboten werden."
 - Rechnung: "Schön, dass alles gut angekommen ist. Die Rechnung zu Bestellung #… finden Sie im Anhang."
-- E-Book: "Kein Problem, hier sind die Download-Links zu deiner Bestellung #… noch einmal: [LINK EINFÜGEN]"
 - Dank/Lob (Simon): "Wir freuen uns sehr darüber. Vielen Dank! Wir wünschen dir schöne Feiertage!" oder "Vielen Dank! Wir wünschen dir ebenfalls ein schönes Yulfest und tolle Feiertage!" Nach geklärtem Missverständnis: "Gar kein Problem, das kann ja mal passieren! Schön, dass wir das klären konnten."
 - Proben: "Unsere Proben sind ab Januar verfügbar. Trag dich gern in den Newsletter ein, dann erfährst du es zuerst."
 
