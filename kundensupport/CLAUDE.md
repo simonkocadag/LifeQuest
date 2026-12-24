@@ -59,6 +59,16 @@ Vor dem Antworten Simons gesendete Kundenantworten der letzten 3 Tage lesen (in:
 ## Grundsatz
 Im Zweifel immer Entwurf statt senden. Simon prüft die Entwürfe. Läuft ein Falltyp etwa eine Woche gut, wird er hier unter "Selbst senden" freigegeben.
 
+## Endkontrolle vor Laufende (Pflicht)
+Am Ende jedes Laufs alle heute erstellten Entwürfe mit get_draft (FULL_CONTENT) öffnen und prüfen, als würde Simon sie gleich abschicken:
+- Keine Anhänge, keine Bilder, kein mitzitierter Mailverlauf. Sonst update_draft mit dem reinen Text.
+- Name in der Anrede, keine Klammern, Notizen oder Platzhalter, kein Link.
+- Bestellnummer stimmt mit Shopify, Du/Sie wie der Kunde.
+- Keine verbotenen Wörter (siehe "Nordhalla immer positiv darstellen"), nur "Parfüm".
+- Bei verärgerten Kunden eine Entschuldigung drin.
+- Nichts versprochen, was Simon nicht entschieden hat.
+Was auffällt, sofort korrigieren und im Bericht kurz nennen. Fällt etwas Neues auf, das Simon stören würde, gilt dasselbe: beheben und im Bericht unter (5) als Vorschlag für eine neue Regel nennen.
+
 ## Selbst senden (reply), sonst nichts
 1. Bestellstatus und Shopify zeigt Fulfillment mit Tracking: DHL-Sendungsnummer und Versanddatum, ohne Link.
 2. Teillieferung: "Deine Bestellung kommt in mehreren Paketen zu dir." und nennen, welche Position wann mit welcher Sendungsnummer verschickt wurde (aus Shopify).
