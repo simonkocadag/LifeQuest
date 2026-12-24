@@ -51,6 +51,7 @@ Vor dem Antworten Simons gesendete Kundenantworten der letzten 3 Tage lesen (in:
 - Fehlt eine Information für eine Zusage, die sichere Formulierung aus den Mustern nehmen statt einer Lücke. Lässt sich der Fall ohne Simons Entscheidung gar nicht beantworten (z. B. Personalisierung, Geld), keinen Entwurf schreiben, nur Bericht.
 - Immer mit Namen anreden: Vorname bzw. Nachname aus Shopify (customer firstName/lastName), wenn die Mail keinen Namen nennt. "Hallo," nur, wenn auch Shopify keinen Namen hat.
 - Pro Thread nur ein Entwurf: Liegt im Thread schon ein Entwurf von uns, diesen mit delete_draft löschen und den neuen schreiben.
+- Keine Anhänge: create_draft mit replyToMessageId hängt Bilder aus der zitierten Kundenmail an (image001.jpg usw.). Deshalb nach JEDEM create_draft sofort update_draft mit genau demselben Text aufrufen. Das entfernt alle Anhänge und das Zitat. Auch beim Selbst-Senden nie Anhänge mitschicken.
 - Sendungsverfolgung: KEIN Link, nur die Nummer: "Die Sendungsnummer lautet 00340434...". (Gilt auch beim Selbst-Senden.)
 - E-Book-Link fehlt: keinen Entwurf, nur Bericht (Link kommt aus Digital Products).
 - Rücksendeadresse ausschreiben: die Shop-Adresse aus dem Fuß unserer Newsletter-Mails (Absender simax@nordhalla.de), Name "Nordhalla" davor.
